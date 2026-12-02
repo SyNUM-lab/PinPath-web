@@ -8,6 +8,21 @@ layout: pages
 <div class="row">
   <div class="col-sm-12 px-3">
 	  <div class="jumbotron p-5 h-100" style="text-align: justify">
+	      <p class="lead">November 23, 2026 |</p>
+		  <h1><b>Version 1.0.0</b></h1>
+		  <ul>
+		  	<li>Bioconductor 3.24 release.</li>
+		  </ul>
+	  </div>
+  </div>
+</div>
+<br />
+<br />
+
+<div class="container px-1">
+<div class="row">
+  <div class="col-sm-12 px-3">
+	  <div class="jumbotron p-5 h-100" style="text-align: justify">
 	      <p class="lead">October 15, 2026 |</p>
 		  <h1><b>Version 0.99.6</b></h1>
 		  <ul>

@@ -12,7 +12,16 @@ layout: pages
 <br>
 
 ## Installation
-Use the following R code to install the development version of the PinPath package:
+Use the following R code to install PinPath via Bioconductor:
+
+```r
+if (!require("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install("PinPath")
+```
+
+If you want to install the development version of the PinPath, use the following code:
 
 ```r
 # install "remotes" package
