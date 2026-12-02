@@ -25,7 +25,8 @@ If you want to install the development version of the PinPath, use the following
 
 ```r
 # install "remotes" package
-install.packages("remotes")
+if (!require("remotes", quietly = TRUE))
+    install.packages("remotes")
       
 # Install PinPath from GitHub
 remotes::install_github("SyNUM-lab/PinPath") 
